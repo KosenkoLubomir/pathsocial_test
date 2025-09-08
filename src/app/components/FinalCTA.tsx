@@ -1,4 +1,3 @@
-import { ArrowRight, Users } from "lucide-react";
 import CustomButton from "./CustomButton";
 
 const FinalCTA = () => {
@@ -31,8 +30,8 @@ const FinalCTA = () => {
                 </p>
               </div>
               <blockquote className="bg-gradient-to-b from-orange-600 to-pink-600 p-6 text-md text-white leading-relaxed">
-                "Very helpful customer service! Path Social has helped me get
-                users to my page and interact with my content!"
+                &ldquo;Very helpful customer service! Path Social has helped me
+                get users to my page and interact with my content!&rdquo;
               </blockquote>
             </div>
           </div>

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ChevronDown, Plus, Minus } from "lucide-react";
+import { Plus, Minus } from "lucide-react";
 import { FAQ } from "../types";
 
 const FAQComponent = () => {
@@ -62,8 +62,8 @@ const FAQComponent = () => {
             Everything You Need to Know
           </h2>
           <p className="text-xl text-gray-600">
-            Still have questions? Don't hesitate to email or start a live chat
-            with us!
+            Still have questions? Don&apos;t hesitate to email or start a live
+            chat with us!
           </p>
         </div>
 

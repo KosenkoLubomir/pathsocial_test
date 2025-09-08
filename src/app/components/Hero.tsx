@@ -5,7 +5,7 @@ const Hero = () => {
         Affordable, Accelerated, Organic Instagram Growth.
       </h1>
       <p className="text-xl text-gray-500">
-        No bots. No fake users. Guaranteed results or it's free!
+        No bots. No fake users. Guaranteed results or it&apos;s free!
       </p>
     </section>
   );

@@ -1,4 +1,4 @@
-import { Check, Minus, X } from "lucide-react";
+import { Check, Minus } from "lucide-react";
 import { Feature } from "../types";
 import React from "react";
 
@@ -139,7 +139,7 @@ const FeaturesTable = () => {
           <thead className="bg-gray-50">
             <tr>
               <th className="px-12 py-8 text-left text-3xl bg-slate-900 font-semibold text-white">
-                What's Included
+                What&apos;s Included
               </th>
               <th className="px-12 py-8 text-left text-3xl font-bold text-white bg-slate-900">
                 Core

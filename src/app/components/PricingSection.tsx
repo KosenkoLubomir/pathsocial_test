@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Check, CheckCircle, CircleQuestionMark } from "lucide-react";
+import { CheckCircle, CircleQuestionMark } from "lucide-react";
 import { getPricingTiers } from "../data/pricing";
 import CustomButton from "./CustomButton";
 

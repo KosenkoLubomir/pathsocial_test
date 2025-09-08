@@ -9,7 +9,7 @@ const CustomerSuccess = () => {
       <div className="grid grid-cols-2 gap-4 items-center mb-2">
         <div>
           <h2 className="text-4xl font-medium mb-6 pr-20">
-            We'll take lead on your Instagram growth journey.
+            We&apos;ll take lead on your Instagram growth journey.
           </h2>
           <p className="text-xl text-gray-300 mb-12">
             Create your account and start growing in 2 minutes.

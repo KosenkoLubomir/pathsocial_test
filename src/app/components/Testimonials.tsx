@@ -18,11 +18,11 @@ const Testimonials = () => {
           </div>
 
           <blockquote className="text-center text-xl text-gray-500 mb-8 leading-relaxed">
-            "We've been using Path Social since we started our business 2 years
-            ago with 100 followers. Now we've hit 40k followers and our
-            engagement has been crazy. We get dozens of DMs everyday from
-            followers asking about our fitness plans. It definitely feels like
-            Path is a part of our team!"
+            &ldquo;We&apos;ve been using Path Social since we started our
+            business 2 years ago with 100 followers. Now we&apos;ve hit 40k
+            followers and our engagement has been crazy. We get dozens of DMs
+            everyday from followers asking about our fitness plans. It
+            definitely feels like Path is a part of our team!&rdquo;
           </blockquote>
 
           <div className="border-b border-gray-400 mb-8">
